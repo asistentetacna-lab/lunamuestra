@@ -8,13 +8,18 @@
     --border-color: #e2e8f0;
   }
 
-  .luna-page {
+ .luna-page {
     font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
     color: var(--text-dark);
     line-height: 1.6;
-    max-width: 900px;
+    max-width: 1200px; /* <--- CAMBIA ESTO */
     margin: 0 auto;
-    padding: 10px;
+    padding: 10px 20px; /* Le damos un poquito más de aire a los lados */
+  
+   /* Ocultar barra lateral derecha de Canvas para esta página */
+  #right-side-wrapper { display: none !important; }
+  /* Dar más espacio al contenedor central */
+  .ic-Layout-contentMain { padding: 0 20px !important; }
   }
 
   /* --- BANNER PRINCIPAL --- */
